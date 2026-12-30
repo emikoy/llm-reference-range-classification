@@ -1,0 +1,4 @@
+{"type":"ja_no_unit","template":"測定値{point}は基準範囲{min}-{max}に対してどのような関係にありますか。\n次のラベルのいずれか1つのみを出力してください：LOW / IN / HIGH"}
+{"type":"ja_with_unit","template":"測定値{point}{unit_ja}は基準範囲{min}-{max}{unit_ja}に対してどのような関係にありますか。\n次のラベルのいずれか1つのみを出力してください：LOW / IN / HIGH"}
+{"type":"ja_with_name_unit","template":"{item_ja}の測定値{point}{unit_ja}は基準範囲{min}-{max}{unit_ja}に対してどのような関係にありますか。\n次のラベルのいずれか1つのみを出力してください：LOW / IN / HIGH"}
+{"type":"ja_with_name_no_unit","template":"{item_ja}の測定値{point}は基準範囲{min}-{max}に対してどのような関係にありますか。\n次のラベルのいずれか1つのみを出力してください：LOW / IN / HIGH"}
