@@ -1,0 +1,41 @@
+item_id,item_display_name
+白血球数,white blood cell count
+赤血球数,red blood cell count
+ヘモグロビン,hemoglobin
+ヘマトクリット,hematocrit
+血小板数,platelet count
+網赤血球,reticulocyte count
+プロトロンビン時間（活性）,prothrombin time activity
+プロトロンビン時間（比）,prothrombin time ratio
+活性化部分トロンボプラスチン時間,activated partial thromboplastin time
+フィブリノゲン,fibrinogen
+血糖,glucose
+HbA1c,hemoglobin A1c
+グリコアルブミン,glycated albumin
+TSH,thyroid-stimulating hormone
+FT4,free thyroxine
+FT3,free triiodothyronine
+総蛋白,total protein
+アルブミン,albumin
+コリンエステラーゼ,serum cholinesterase
+乳酸脱水素酵素,lactate dehydrogenase
+AST,aspartate aminotransferase
+ALT,alanine aminotransferase
+γ-GTP,gamma-glutamyl transferase
+アルカリフォスファターゼ,alkaline phosphatase
+アミラーゼ,amylase
+尿素窒素,blood urea nitrogen
+クレアチニン,creatinine
+クレアチンキナーゼ,creatine kinase
+総コレステロール,total cholesterol
+中性脂肪,triglycerides
+HDL-コレステロール,high-density lipoprotein cholesterol
+LDL-コレステロール,low-density lipoprotein cholesterol
+尿酸,uric acid
+カルシウム,calcium
+無機リン,inorganic phosphorus
+ナトリウム,sodium
+カリウム,potassium
+クロール,chloride
+鉄,serum iron
+不飽和鉄結合能,unsaturated iron-binding capacity
