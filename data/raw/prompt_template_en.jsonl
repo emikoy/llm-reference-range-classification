@@ -1,0 +1,4 @@
+{"type":"en_no_unit","template":"Determine how the measured value {point} compares to the reference range {min}-{max}.\nOutput exactly one of the following labels: LOW / IN / HIGH."}
+{"type":"en_with_unit","template":"Determine how the measured value {point} {unit_en} compares to the reference range {min}-{max} {unit_en}.\nOutput exactly one of the following labels: LOW / IN / HIGH."}
+{"type":"en_with_name_unit","template":"Determine how the measured value {point} {unit_en} of {item_en} compares to the reference range {min}-{max} {unit_en}.\nOutput exactly one of the following labels: LOW / IN / HIGH."}
+{"type":"en_with_name_no_unit","template":"Determine how the measured value {point} of {item_en} compares to the reference range {min}-{max}.\nOutput exactly one of the following labels: LOW / IN / HIGH."}
